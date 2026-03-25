@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0b0d" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Orange Fortress Studio</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#projects">Skip to projects</a>
+
+    <div class="bg" aria-hidden="true">
+      <canvas id="bg-canvas"></canvas>
+      <div class="bg-gradients"></div>
+      <div class="grain"></div>
+    </div>
+
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a class="brand" href="#top" data-scroll>
+          <svg
+            id="logo-shield"
+            class="brand-logo"
+            viewBox="0 0 64 64"
+            role="img"
+            aria-label="Studio logo"
+          ></svg>
+          <div class="brand-text">
+            <div class="brand-title">ORANGE FORTRESS</div>
+            <div class="brand-sub">Indie Game Studio</div>
+          </div>
+        </a>
+
+        <nav class="nav-links" id="navMenu" aria-label="Primary navigation">
+          <a href="#about" data-scroll>About</a>
+          <a href="#projects" data-scroll>Projects</a>
+          <a href="#featured" data-scroll>Featured</a>
+          <a href="#tech" data-scroll>Tech</a>
+          <a href="#contact" data-scroll class="nav-cta"
+            >Start a Project</a
+          >
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="top" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-left">
+            <div class="pill reveal">
+              <svg
+                class="pill-logo"
+                viewBox="0 0 64 64"
+                role="presentation"
+                aria-hidden="true"
+              ></svg>
+              <span class="pill-text">PREMIUM INDIE STUDIO</span>
+            </div>
+
+            <h1 class="hero-title reveal">
+              <span class="hero-title-orange">ORANGE</span>
+              <span class="hero-title-gold">FORTRESS</span>
+            </h1>
+
+            <p class="hero-subtitle reveal">
+              We build <span class="gold-em">brutally fun</span> experiences.
+            </p>
+
+            <div class="cta-row reveal">
+              <a class="btn btn-gold" href="#projects" data-scroll
+                >View Projects</a
+              >
+              <a class="btn btn-outline" href="#contact" data-scroll
+                >Contact</a
+              >
+            </div>
+
+            <div class="hero-meta reveal">
+              <div class="meta-dot"></div>
+              Ships with sharp UX + fast feedback loops.
+            </div>
+          </div>
+
+          <div class="hero-right reveal">
+            <div class="panel">
+              <div class="panel-top">
+                <div class="panel-kicker">STUDIO SIGNAL</div>
+                <div class="panel-lamp" aria-hidden="true"></div>
+              </div>
+
+              <div class="stat-grid">
+                <div class="stat">
+                  <div class="stat-label">Titles</div>
+                  <div class="stat-value">12</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-label">Prototypes</div>
+                  <div class="stat-value">48+</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-label">Mood</div>
+                  <div class="stat-value">Brutal Fun</div>
+                </div>
+              </div>
+
+              <div class="panel-box">
+                <div class="panel-box-title">What we do best</div>
+                <ul class="panel-list">
+                  <li>
+                    <span class="list-bullet"></span>
+                    Game feel, movement, and crunchy combat feedback.
+                  </li>
+                  <li>
+                    <span class="list-bullet"></span>
+                    UI that reads like a HUD, not a dashboard.
+                  </li>
+                  <li>
+                    <span class="list-bullet"></span>
+                    Rapid iteration with polish that survives playtests.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-mountains" aria-hidden="true">
+          <svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice">
+            <defs>
+              <linearGradient id="mGold" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="rgba(215,180,90,0.35)" />
+                <stop offset="55%" stop-color="rgba(215,180,90,0.12)" />
+                <stop offset="100%" stop-color="rgba(215,180,90,0)" />
+              </linearGradient>
+              <linearGradient id="mStone" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="rgba(199,200,209,0.16)" />
+                <stop offset="100%" stop-color="rgba(43,43,47,0.02)" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M0,420 L140,310 L220,360 L300,260 L390,320 L470,220 L560,300 L650,190 L760,280 L860,210 L980,320 L1060,260 L1200,340 L1200,520 L0,520 Z"
+              fill="url(#mStone)"
+            />
+            <path
+              d="M0,420 L140,310 L220,360 L300,260 L390,320 L470,220 L560,300 L650,190 L760,280 L860,210 L980,320 L1060,260 L1200,340"
+              stroke="url(#mGold)"
+              stroke-width="6"
+              stroke-linejoin="miter"
+              fill="none"
+            />
+          </svg>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div class="kicker">ABOUT</div>
+            <h2 class="section-title">Built for momentum. Designed for chaos.</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card reveal">
+              <p class="lead">
+                Orange Fortress Studio is a boutique indie team focused on tight
+                game feel, sharp UI, and satisfying feedback. We combine
+                crunchy mechanics with premium presentation so every prototype
+                lands as something you want to play, again and again.
+              </p>
+            </div>
+
+            <div class="about-card reveal">
+              <div class="about-subtitle">Studio values</div>
+              <div class="value-row">
+                <span class="value-dot"></span>
+                Make it readable, make it responsive, make it fun.
+              </div>
+              <div class="value-row">
+                <span class="value-dot"></span>
+                Motion is feedback, not decoration.
+              </div>
+              <div class="value-row">
+                <span class="value-dot"></span>
+                Pixel edges, modern polish.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div class="kicker">PROJECTS</div>
+            <h2 class="section-title">Brutal feel. Premium polish.</h2>
+            <p class="section-note">
+              Mock cards + placeholders. Replace with real screenshots anytime.
+            </p>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <section id="featured" class="section">
+        <div class="container">
+          <div class="section-head split">
+            <div>
+              <div class="kicker">FEATURED</div>
+              <h2 class="section-title">GooberDash</h2>
+            </div>
+            <p class="section-note right-note">
+              A tiny hero. A loud universe. Mock gameplay trailer.
+            </p>
+          </div>
+
+          <div class="featured-card reveal">
+            <div class="featured-glow" aria-hidden="true"></div>
+            <div class="featured-grid">
+              <div class="featured-media">
+                <div class="banner-frame">
+                  <div class="banner-overlay"></div>
+                  <div class="banner-grid"></div>
+
+                  <div class="banner-copy">
+                    <div class="banner-kicker">
+                      <span class="banner-dot"></span>
+                      GAME BANNER
+                    </div>
+                    <div class="banner-title">
+                      <div>GOOBER</div>
+                      <div class="gold-em">DASH</div>
+                    </div>
+                    <div class="banner-desc">
+                      Fast platforming + crunchy dash combat. Built to feel
+                      amazing at 60 FPS (with mock visuals for this demo).
+                    </div>
+                  </div>
+
+                  <svg
+                    class="banner-mountain"
+                    viewBox="0 0 1200 220"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M0 170 L120 120 L200 150 L300 80 L390 120 L480 65 L600 130 L720 60 L810 110 L900 70 L1010 130 L1120 95 L1200 120 L1200 220 L0 220 Z"
+                      fill="rgba(43,43,47,0.58)"
+                      stroke="rgba(215,180,90,0.28)"
+                      stroke-width="6"
+                      stroke-linejoin="miter"
+                    />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="featured-side">
+                <div class="featured-side-kicker">WHY IT HITS</div>
+                <p class="featured-side-text">
+                  GooberDash is a speed-first adventure where movement is combat.
+                  We obsess over input buffering, hitstop timing, and HUD clarity
+                  so every run feels like a victory lap.
+                </p>
+
+                <div class="featured-actions">
+                  <button
+                    type="button"
+                    class="btn btn-gold btn-wide"
+                    id="playNowBtn"
+                  >
+                    Play Now
+                  </button>
+                  <div class="featured-grid-mini">
+                    <div class="mini">
+                      <div class="mini-label">Mode</div>
+                      <div class="mini-value">Arcade Run</div>
+                    </div>
+                    <div class="mini">
+                      <div class="mini-label">Focus</div>
+                      <div class="mini-value">Game Feel</div>
+                    </div>
+                    <div class="mini">
+                      <div class="mini-label">Build</div>
+                      <div class="mini-value">Frontend Mock</div>
+                    </div>
+                    <div class="mini">
+                      <div class="mini-label">Vibe</div>
+                      <div class="mini-value">Brutal Fun</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="grain grain-anim" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tech" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div class="kicker">TECH STACK</div>
+            <h2 class="section-title">Tools we ship with</h2>
+            <p class="section-note">
+              Clean UI, smooth motion, and fast iteration. All mock content
+              placeholders—swap in real pipelines anytime.
+            </p>
+          </div>
+
+          <div class="tech-grid" id="techGrid"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container contact-grid">
+          <div class="contact-left reveal">
+            <div class="kicker">CONTACT</div>
+            <h2 class="section-title contact-title">
+              Let&apos;s build something brutal.
+            </h2>
+            <p class="section-note">
+              This form is frontend-only. It won&apos;t submit anywhere—perfect
+              for portfolio UI.
+            </p>
+
+            <div class="contact-prompts">
+              <div class="contact-prompt-head">Quick prompts</div>
+              <div class="prompt-row">
+                <span class="value-dot"></span>
+                What are you building (and what&apos;s the timeline)?
+              </div>
+              <div class="prompt-row">
+                <span class="value-dot"></span>
+                Which parts need the most crunch (UI, feel, content, perf)?
+              </div>
+              <div class="prompt-row">
+                <span class="value-dot"></span>
+                Send a reference link. We love prototypes.
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-right reveal">
+            <div class="contact-card">
+              <form id="contactForm" class="form">
+                <div class="form-row">
+                  <label class="field">
+                    <div class="field-label">Name</div>
+                    <input
+                      name="name"
+                      type="text"
+                      placeholder="Your name"
+                      autocomplete="name"
+                      required
+                    />
+                  </label>
+                  <label class="field">
+                    <div class="field-label">Email</div>
+                    <input
+                      name="email"
+                      type="email"
+                      placeholder="you@studio.com"
+                      autocomplete="email"
+                      required
+                    />
+                  </label>
+                </div>
+
+                <label class="field">
+                  <div class="field-label">Message</div>
+                  <textarea
+                    name="message"
+                    rows="5"
+                    placeholder="Tell us what you want to build..."
+                    required
+                  ></textarea>
+                </label>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-gold btn-wide">
+                    Send Message
+                  </button>
+                  <div class="form-note">No backend connected. UI-only demo.</div>
+                </div>
+
+                <div id="formStatus" class="form-status" aria-live="polite"></div>
+              </form>
+              <div class="grain grain-anim opacity-55" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="footer-title">ORANGE FORTRESS</div>
+          <div class="footer-sub">
+            Premium indie studio UI demo (frontend-only).
+          </div>
+        </div>
+
+        <div class="footer-actions">
+          <a class="footer-link" href="#top" data-scroll>Back to top</a>
+          <a class="btn btn-outline btn-small" href="#contact" data-scroll
+            >Contact</a
+          >
+        </div>
+      </div>
+
+      <div class="footer-copy">
+        © <span id="year"></span> Orange Fortress Studio. All gameplay concepts are mock content.
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
